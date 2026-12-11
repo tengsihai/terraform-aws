@@ -108,9 +108,9 @@ timeline
     2026 : v3.0
 ```
 
-## 11. userJourney
+## 11. Journey
 ```mermaid
-userJourney
+Journey
     title User Login Flow
     section Login
         Open page: 5: User
@@ -131,18 +131,6 @@ quadrantChart
     Task A: [0.2, 0.8]
     Task B: [0.7, 0.3]
 ```
-
-## 13. C4
-```mermaid
-C4Context
-    title System Context
-    Person(User)
-    System(App)
-    System_Ext(Payment)
-    User --> App
-    App --> Payment
-```
-
 ## Beta / Experimental (may fail)
 
 ### xychart-beta
@@ -177,15 +165,6 @@ kanban
     column "Done"
         card "Deploy"
 ```
-
-### radar-beta
-```mermaid
-radar-beta
-    title Skill Radar
-    axis "Python" "Cloud" "Security"
-    "Me": [80,70,60]
-```
-
 ### block-beta
 ```mermaid
 block-beta
